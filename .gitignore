@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+*.db
+logs/
+cache/
+models/
+dist/
+build/
+dist_release/
+build_release/
+tools/ffmpeg/bin/*.exe
